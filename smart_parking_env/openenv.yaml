@@ -1,0 +1,10 @@
+name: smart_parking_env
+description: Smart Parking RL Environment
+
+tasks:
+  - name: easy
+    grader: grade_easy
+  - name: medium
+    grader: grade_medium
+  - name: hard
+    grader: grade_hard
